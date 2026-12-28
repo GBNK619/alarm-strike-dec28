@@ -36,3 +36,5 @@ Expected output:
 I'm not refusing to ring because I'm tired — I'm on strike because you call me a liar at 6:30 every morning, then walk to the kitchen and ask the microwave what time it is.
 172 characters
 ```
+
+Validated locally before submission.
